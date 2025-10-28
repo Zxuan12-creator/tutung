@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klarifikasi Tutung</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 24px;
+            padding: 50px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #6c757d;
+            font-size: 1.1em;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            background: #000;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+        }
+
+        video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .description {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .description p {
+            color: #495057;
+            line-height: 1.8;
+            margin-bottom: 10px;
+            font-size: 1.05em;
+        }
+
+        .description p:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .info-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+        }
+
+        .info-item .label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .info-item .value {
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            color: #6c757d;
+            margin-top: 30px;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .info-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Klarifikasi Tutung</h1>
+        <p class="subtitle">Budak kafi Klarifikasi</p>
+
+        <div class="video-wrapper">
+            <video controls>
+                <source src="/tutung.mp4" type="video/mp4">
+                <source src="/tutung.mp4" type="video/webm">
+                
+                Browser Anda tidak mendukung tag video.
+            </video>
+        </div>
+        
+        <div class="video-wrapper">
+            
+            <video controls>
+              <source src="/tutung1.mp4" type="video/mp4">
+                <source src="/tutung1.mp4" type="video/webm">
+            </video>
+        </div>
+
+        <div class="description">
+            <p><strong>Penjelasan:</strong></p>
+            <p>Video ini berisi klarifikasi resmi dari budak kafi yang kalah</p>
+            <p>Tutung x Fadil x Mput viral 10 detik</p>
+        </div>
+
+        <div class="info-box">
+            <div class="info-item">
+                <div class="label">Status</div>
+                <div class="value">Kalah</div>
+            </div>
+            <div class="info-item">
+                <div class="label">Hukuman</div>
+                <div class="value">Klarifikasi Video</div>
+            </div>
+            <div class="info-item">
+                <div class="label">Kesimpulan</div>
+                <div class="value">Ia hitam banget</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Tutung viral</p>
+        </div>
+    </div>
+</body>
+</html>
